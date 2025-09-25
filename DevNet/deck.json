@@ -1,0 +1,337 @@
+{
+    "__type__": "Deck",
+    "children": [
+        {
+            "__type__": "Deck",
+            "children": [],
+            "crowdanki_uuid": "f547e842-9a22-11f0-a8f3-1cce5199201e",
+            "deck_config_uuid": "f547e843-9a22-11f0-bd4b-1cce5199201e",
+            "desc": "",
+            "dyn": 0,
+            "extendNew": 0,
+            "extendRev": 0,
+            "media_files": [],
+            "name": "F1 - DevNet",
+            "newLimit": null,
+            "newLimitToday": null,
+            "notes": [
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<pre>devasc@labvm:~/Documents$ ls -l myfile.sh \n-rwxrwxrwr 1 self test 15 Mar 30 21:24 myfile.sh\nSay the format</pre>",
+                        ""
+                    ],
+                    "guid": ":hQ(oy_4i",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<strong>A Linux system administrator is searching the passwd file for any username that starts with a digit. Which&nbsp;<code>grep</code>&nbsp;command should the administrator use?<br></strong><div><div>grep ‘^[0-9]’ /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep ‘(0-9}’ /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep ‘[0-9]’ /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep ‘_[0-9]’ /etc/passwd&nbsp; &nbsp; &nbsp; &nbsp;</div></div>",
+                        "<div><strong><code>grep '^[0-9]' /etc/passwd</code></strong></div>\n<ul>\n<li>\n<div><code>^</code> → anchors to the <strong>start of the line</strong></div>\n</li>\n<li>\n<div><code>[0-9]</code> → matches a single digit</div></li></ul>"
+                    ],
+                    "guid": "phAK!.f[hF",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<div>\n<strong>A system administrator of a Linux server is searching \nthe passwd file for the username taylor that appears at the beginning of\n the line. Which grep command should the administrator use?</strong>\n</div>\n<div>\n\n\n                  Group of answer choices\n                \n<div>\n\n\n\n\n<div>\n        grep ‘.taylor’ /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep taylor /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep ‘[taylor]’ /etc/passwd\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        grep ‘^taylor’ /etc/passwd&nbsp; &nbsp; &nbsp; &nbsp;</div>\n\n</div></div>",
+                        "<div><strong><code>grep '^taylor' /etc/passwd</code></strong></div>\n<ul>\n<li>\n<div><code>^</code> anchors the regex to the <strong>start of the line</strong></div>\n</li>\n<li>\n<div>Matches only lines beginning with <code>taylor</code></div>\n</li>\n<li>\n<div>✅ Correct.</div></li></ul><br>"
+                    ],
+                    "guid": "MQ1i7P7~8[",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<div>\n<div><strong>A user issues a Linux command and the result is shown:</strong></div>\n<pre>total 40 \ndrwxr-xr-x 2 devasc devasc 4096 Mar 30 21:25 Desktop \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Documents \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Downloads \ndrwxr-xr-x 5 devasc devasc 4096 Mar 30 21:21 labs \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Music \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Pictures \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Public \ndrwxr-xr-x 5 devasc devasc 4096 Mar 30 21:24 snap \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Templates \ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Videos \ndevasc@labvm:~$</pre>\n<div><strong>Which Linux command is used to display the contents of the current directory as shown?</strong></div><div>ls -lr</div></div><div>\n<div>\n\n\n\n\n<div>\n        ls -a\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ls\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ls -l&nbsp; &nbsp; &nbsp; &nbsp;</div></div></div>",
+                        "ls -l"
+                    ],
+                    "guid": "EFJ&w,1Pm}",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<div><pre>&gt;&gt;&gt; y=2\n&gt;&gt;&gt; y*3\n6\n&gt;&gt;&gt; 'Test'*y</pre>\n<div><strong>What is the result?</strong></div>\n</div>\n<div>\n\n\n                  Group of answer choices\n                \n<div>\n\n\n\n\n<div>\n        TypeError: A string type cannot be multiplied by an integer.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ‘Test2\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ‘Test6’\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ‘TestTest’\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        ‘TestTestTestTestTestTest’&nbsp; &nbsp; &nbsp; &nbsp;</div>\n\n</div></div>",
+                        "‘TestTest’"
+                    ],
+                    "guid": "M?t%=Zxnse",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "What does ps do in linux?",
+                        "show active processes"
+                    ],
+                    "guid": "O{1vPg%{|[",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<strong>A system administrator issues the apt-get upgrade command on a Linux operating system. What is the purpose of this command?<br></strong><div>\n\n\n\n\n<div>A specific application named upgrade will be installed.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        Every application installed will update itself to the latest version.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        The remote repository of applications and dependencies will be updated to the latest version.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        Operating system updates are downloaded and will be installed.&nbsp; &nbsp; &nbsp; &nbsp;</div></div>",
+                        "Every application installed will update itself to the latest version."
+                    ],
+                    "guid": "DnQ?>9%9_O",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<div><div><div><div>\n<strong>A network engineer needs to review the status of all \nnetwork interfaces of a server running a Linux operating system. The \nengineer enters the command&nbsp;<code>ifconfig -a</code>. What is the resuit of this command?</strong>\n</div>\n<div>\n\n\n                  Group of answer choices\n                \n<div>\n\n\n\n\n<div>\n        The host routing table will be displayed.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        The ARP table of the computer will be displayed.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        All active interfaces will display information.\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        Both active and inactive interfaces will display information.&nbsp; &nbsp; &nbsp; &nbsp;</div>\n\n</div>\n\n</div>\n<div>\n</div>\n</div>\n<div></div>\n</div>\n</div>\n<div></div>",
+                        "<strong>Both active and inactive interfaces will display information.<br></strong><br>-a means all interfaces"
+                    ],
+                    "guid": "N;8)7:6-O*",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "<div>\n<strong>A Linux administrator is attempting to use a terminal \nto configure the network interface card on a computer. The administrator\n receives a message that the administrator does not have necessary \npermissions to perform the configuration. What should be done prior to \nthe configuration command?</strong>\n</div>\n<div>\n\n\n                  Group of answer choices\n                \n<div>\n\n\n\n\n<div>\n        change the chmod permissions on the network configuration file\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        identify a different network interface\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        use the sudo command\n      </div>\n\n</div>\n<div>\n\n\n\n\n<div>\n        use a different user account&nbsp; &nbsp; &nbsp; &nbsp;</div>\n\n</div></div>",
+                        "use the sudo<br><br>sudo means superuser do"
+                    ],
+                    "guid": "s`:jqDTm+(",
+                    "note_model_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+                    "tags": []
+                }
+            ],
+            "reviewLimit": null,
+            "reviewLimitToday": null
+        }
+    ],
+    "crowdanki_uuid": "f546c31d-9a22-11f0-b35a-1cce5199201e",
+    "deck_config_uuid": "f5471113-9a22-11f0-9381-1cce5199201e",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "f5471113-9a22-11f0-9381-1cce5199201e",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Laws",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 500
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 600
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        },
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "f547e843-9a22-11f0-bd4b-1cce5199201e",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Laws",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 500
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 600
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "DevNet",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "f548365f-9a22-11f0-bc0c-1cce5199201e",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 3247294201573310258,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -2442675033474601818,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 1249283398587983046,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
